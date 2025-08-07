@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>HTTP Tester</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>HTTP Tester через DevTools</h1>
+
+  <div class="buttons">
+    <button onclick="getUsers()">GET: Получить пользователей</button>
+    <button onclick="createUser()">POST: Создать пользователя</button>
+    <button onclick="updateUser()">PUT: Обновить пользователя</button>
+    <button onclick="deleteUser()">DELETE: Удалить пользователя</button>
+    <button onclick="causeError()">GET: Ошибка 404</button>
+  </div>
+
+  <pre id="output">Здесь будет вывод...</pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
